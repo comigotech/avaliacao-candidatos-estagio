@@ -1,73 +1,155 @@
-# Avaliação para Candidatos a Estágio - Desenvolvedor TypeScript
+# Desafio Fullstack JavaScript e TypeScript
 
-<img width="2000" height="2000" alt="Image" src="https://github.com/user-attachments/assets/e645667c-a5a4-4045-9934-a8f02dc7a3f9" />
+## Objetivo
 
-Bem-vindo(a)! Que bom que você tem interesse em se juntar a equipe de desenvolvimento da Comigo!
+Resolver desafios de lógica de programação, JavaScript e TypeScript utilizando boas práticas de desenvolvimento, organização de projeto e tipagem estática.
 
-Este repositório contém o desafio para candidatos à vaga de estágio em desenvolvimento. O objetivo é avaliar seu raciocínio lógico, capacidade de resolução de problemas, conhecimento em programação e evolução no uso de tecnologias.
+## Requisitos
 
-## Como funciona
+- Node.js LTS
+- npm
+- Git
 
-O desafio é dividido em etapas de dificuldade crescente. Siga as instruções de cada etapa e envie suas soluções conforme orientado.
+## Instalação
 
-Esse desafio deve ser realizado até onde você conseguir. É interessante que tente resolver com o mínimo auxílio de IA possível. Mas sinta-se à vontade para pesquisar na internet sobre conteúdos que o auxiliem, mas evite plágio!
+Instale as dependências do projeto:
 
-Ao final, a entrega deve conter os códigos produzidos e um README.md explicando os códigos produzidos em cada etapa de maneira sucinta.
+```bash
+npm install
+```
 
----
+## Scripts disponíveis
 
-## Etapa 1: Resolução de Problemas (Lógica de Programação)
+### Executar Etapa 1
 
-**Objetivo:** Resolver problemas simples utilizando uma linguagem de programação de sua preferência.
-Note que se for uma linguagem que precise ser compilada, liste o compilador e coloque no README do projeto um passo a passo de como gerar o código.
+```bash
+npm run start:etapa1
+```
 
-**Desafios etapa 1:**
-- Implemente uma função que receba um array de números e retorne a soma dos elementos.
+### Executar Etapa 2
 
-- Implemente uma função que receba como parametro um array de números e retorne um array com todos os elementos invertidos.
+```bash
+npm run start:etapa2
+```
 
-- **Desafio** Dado um array de números, crie uma função que receba esse array e um número n qualquer como parametros. O código deve pegar os n primeiros números do array e remove-los do array e concatenar na cauda(parte de traz do array). Trate quaisquer casos que achar necessário.
+### Verificar tipos TypeScript
 
-**Entrega:** Crie um arquivo `etapa1.<extensão>`, ou mais arquivos se desejar, com o código e as chamadas das funções passando os parametros. É interessante que para cada função haja pelo menos três chamadas retornando os valores corretos.
+```bash
+npm run typecheck
+```
 
----
+### Compilar TypeScript
 
-## Etapa 2: JavaScript
+```bash
+npm run build
+```
 
-**Objetivo:** Resolver problemas utilizando JavaScript.
+### Executar Etapa 3
 
-**Desafios sugeridos:**
-- Implemente uma função que filtre números pares de um array.
-- Implemente uma função que conte a frequência de cada palavra em uma frase.
+```bash
+npm run start:etapa3
+```
 
-**Entrega:** Crie um arquivo `etapa2.js`, ou mais caso achar necessário, com o código e exemplos de uso. É interessante que para cada função haja pelo menos três chamadas retornando os valores corretos.
+## Estrutura do projeto
 
----
+```txt
+.
+├── etapa1.js
+├── etapa2.js
+├── etapa3.ts
+├── README.md
+├── package.json
+├── package-lock.json
+├── tsconfig.json
+└── .gitignore
+```
 
-## Etapa 3: TypeScript
+## Etapa 1 - Lógica de programação
 
-**Objetivo:** Resolver problemas utilizando TypeScript, aproveitando recursos como tipagem estática e interfaces.
+Arquivo:
 
-**Desafios sugeridos:**
-- Implemente uma interface para representar um usuário e uma função que receba um array de usuários e retorne apenas os maiores de idade.
-- Implemente uma função genérica que embaralhe os elementos de um array de qualquer tipo.
-- Implemente um sistema simples de cadastro de produtos, utilizando classes e interfaces.
+```txt
+etapa1.js
+```
 
-**Entrega:** Crie um arquivo `etapa3.ts`, ou mais caso achar necessário, com o código e exemplos de uso.  É interessante que para cada função haja pelo menos três chamadas retornando os valores corretos. Documente as classes utilizadas e descreva exemplos de teste para o sistema.
+Funcionalidades implementadas:
 
----
+- Soma dos elementos de um array de números.
+- Inversão dos elementos de um array de números.
+- Movimentação dos primeiros `n` elementos de um array para o final.
 
-## Dicas
+Casos tratados:
 
-- Escreva exemplos de uso para cada função.
-- Utilize boas práticas de programação.
-- Se desejar, utilize testes automatizados.
+- Validação para garantir que o parâmetro principal seja um array.
+- Validação para garantir que os elementos sejam números válidos.
+- Validação para garantir que `n` seja um número inteiro.
+- Validação para impedir valor negativo em `n`.
+- Tratamento para array vazio.
 
----
+## Etapa 2 - JavaScript
 
-## Como enviar
+Arquivo:
 
-1. Faça um fork deste repositório.
-2. Crie uma branch com seu nome.
-3. Suba seus arquivos de solução utilizando commits.
-4. Abra um Pull Request para revisão.
+```txt
+etapa2.js
+```
+
+Funcionalidades implementadas:
+
+- Filtro de números pares em um array.
+- Contagem da frequência de palavras em uma frase.
+
+Casos tratados:
+
+- Validação para garantir que o parâmetro de números seja um array.
+- Validação para garantir que todos os elementos sejam números válidos.
+- Normalização da frase para letras minúsculas.
+- Remoção de pontuações simples.
+- Tratamento de frase vazia.
+
+## Etapa 3 - TypeScript
+
+Arquivo:
+
+```txt
+etapa3.ts
+```
+
+Funcionalidades implementadas:
+
+- Interface `Usuario`.
+- Função para retornar apenas usuários maiores de idade.
+- Função genérica `embaralharArray<T>` para embaralhar arrays de qualquer tipo.
+- Interface `Produto`.
+- Interface `CadastraProduto`.
+- Classe `SistemaCadastraProdutos`.
+
+## Sistema de cadastro de produtos
+
+A classe `SistemaCadastraProdutos` implementa a interface `CadastraProduto` e representa um cadastro simples de produtos em memória.
+
+Recursos implementados:
+
+- Adicionar produtos com validação de preço e estoque.
+- Listar produtos cadastrados.
+- Buscar produto por ID.
+- Atualizar quantidade em estoque.
+- Calcular o valor total em estoque.
+- Listar produtos com estoque baixo.
+
+Exemplos de teste executados:
+
+- Cadastro de três produtos.
+- Busca por produto existente.
+- Busca por produto inexistente.
+- Atualização de estoque de um produto.
+- Cálculo do valor total em estoque.
+- Listagem de produtos com estoque menor ou igual a um limite.
+
+## Controle de versionamento
+
+Este projeto mantém versionados apenas os arquivos fonte e de configuração necessários para instalação, execução e avaliação do desafio.
+
+- `node_modules/` não é versionado, pois é recriado com `npm install`.
+- `dist/` não é versionado, pois é gerado pelo comando `npm run build`.
+- `package-lock.json` é versionado para manter instalações reproduzíveis.
