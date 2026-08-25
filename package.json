@@ -1,0 +1,12 @@
+{
+  "name": "avaliacao-estagio",
+  "version": "1.0.0",
+  "scripts": {
+    "etapa1": "node etapa1.js",
+    "etapa2": "node etapa2.js",
+    "etapa3": "npx tsx etapa3.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.0.0"
+  }
+}
