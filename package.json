@@ -1,0 +1,20 @@
+{
+  "name": "desafio",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+ "scripts": {
+  "typecheck": "tsc --noEmit",
+  "build": "tsc",
+  "start:etapa1": "node etapa1.js",
+  "start:etapa2": "node etapa2.js",
+  "start:etapa3": "node dist/etapa3.js"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
