@@ -1,0 +1,26 @@
+{
+  "name": "avaliacao-candidatos-estagio",
+  "version": "1.0.0",
+  "description": "<img width=\"2000\" height=\"2000\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/e645667c-a5a4-4045-9934-a8f02dc7a3f9\" />",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/johnysantos22/avaliacao-candidatos-estagio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/johnysantos22/avaliacao-candidatos-estagio/issues"
+  },
+  "homepage": "https://github.com/johnysantos22/avaliacao-candidatos-estagio#readme",
+  "devDependencies": {
+    "@types/node": "^26.3.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^7.0.2"
+  }
+}

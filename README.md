@@ -1,73 +1,42 @@
-# Avaliação para Candidatos a Estágio - Desenvolvedor TypeScript
+Markdown# Avaliação para Candidatos a Estágio - Desenvolvedor TypeScript
 
-<img width="2000" height="2000" alt="Image" src="https://github.com/user-attachments/assets/e645667c-a5a4-4045-9934-a8f02dc7a3f9" />
-
-Bem-vindo(a)! Que bom que você tem interesse em se juntar a equipe de desenvolvimento da Comigo!
-
-Este repositório contém o desafio para candidatos à vaga de estágio em desenvolvimento. O objetivo é avaliar seu raciocínio lógico, capacidade de resolução de problemas, conhecimento em programação e evolução no uso de tecnologias.
-
-## Como funciona
-
-O desafio é dividido em etapas de dificuldade crescente. Siga as instruções de cada etapa e envie suas soluções conforme orientado.
-
-Esse desafio deve ser realizado até onde você conseguir. É interessante que tente resolver com o mínimo auxílio de IA possível. Mas sinta-se à vontade para pesquisar na internet sobre conteúdos que o auxiliem, mas evite plágio!
-
-Ao final, a entrega deve conter os códigos produzidos e um README.md explicando os códigos produzidos em cada etapa de maneira sucinta.
+Este repositório contém a resolução dos desafios técnicos propostos para a vaga de estágio de desenvolvimento. O projeto aborda fundamentos de lógica de programação, manipulação de estruturas em JavaScript e aplicação de recursos do TypeScript (tipagem estática, generics, interfaces e classes).
 
 ---
 
-## Etapa 1: Resolução de Problemas (Lógica de Programação)
+## 🛠️ Tecnologias Utilizadas
 
-**Objetivo:** Resolver problemas simples utilizando uma linguagem de programação de sua preferência.
-Note que se for uma linguagem que precise ser compilada, liste o compilador e coloque no README do projeto um passo a passo de como gerar o código.
-
-**Desafios etapa 1:**
-- Implemente uma função que receba um array de números e retorne a soma dos elementos.
-
-- Implemente uma função que receba como parametro um array de números e retorne um array com todos os elementos invertidos.
-
-- **Desafio** Dado um array de números, crie uma função que receba esse array e um número n qualquer como parametros. O código deve pegar os n primeiros números do array e remove-los do array e concatenar na cauda(parte de traz do array). Trate quaisquer casos que achar necessário.
-
-**Entrega:** Crie um arquivo `etapa1.<extensão>`, ou mais arquivos se desejar, com o código e as chamadas das funções passando os parametros. É interessante que para cada função haja pelo menos três chamadas retornando os valores corretos.
+- **JavaScript (ES6+)**
+- **TypeScript**
+- **Node.js** (v20+)
+- **Git & GitHub**
 
 ---
 
-## Etapa 2: JavaScript
+## 📁 Estrutura do Repositório
 
-**Objetivo:** Resolver problemas utilizando JavaScript.
+```text
+├── etapa1.js       # Etapa 1: Lógica de Programação
+├── etapa2.js       # Etapa 2: Fundamentos de JavaScript
+├── etapa3.ts       # Etapa 3: TypeScript (Interfaces, Generics e POO)
+├── package.json    # Dependências de desenvolvimento
+└── README.md       # Documentação do projeto
+🚀 Como ExecutarPré-requisitosTer o Node.js instalado na máquina.Passo a PassoClone o repositório e acesse a pasta do projeto:Bashgit clone [https://github.com/johnysantos22/avaliacao-candidatos-estagio.git](https://github.com/johnysantos22/avaliacao-candidatos-estagio.git)
+cd avaliacao-candidatos-estagio
+Instale as dependências de desenvolvimento:Bashnpm install
+Execute cada etapa no terminal:Bash# Executar Etapa 1
+node etapa1.js
 
-**Desafios sugeridos:**
-- Implemente uma função que filtre números pares de um array.
-- Implemente uma função que conte a frequência de cada palavra em uma frase.
+# Executar Etapa 2
+node etapa2.js
 
-**Entrega:** Crie um arquivo `etapa2.js`, ou mais caso achar necessário, com o código e exemplos de uso. É interessante que para cada função haja pelo menos três chamadas retornando os valores corretos.
+# Executar Etapa 3 (usando tsx ou Node nativo)
+npx tsx etapa3.ts
 
----
+📌 Explicação das SoluçõesEtapa 1: Resolução de Problemas (etapa1.js)somarElementos(numeros): Percorre a lista numérica acumulando os valores em uma variável de soma e retorna o total consolidado.inverterArray(numeros): Itera o array de trás para frente inserindo os valores em uma nova lista com .push(), garantindo a imutabilidade do array original.moverParaFinal(numeros, n): Utiliza o método .slice() para separar os $n$ primeiros elementos do restante da lista e os concatena no final. Trata valores de $n$ maiores que o tamanho da lista aplicando o operador de resto (n % numeros.length).
 
-## Etapa 3: TypeScript
+Etapa 2: JavaScript (etapa2.js)filtrarPares(numeros): Emprega o método .filter() para retornar apenas os elementos cujo resto da divisão por 2 seja igual a zero (num % 2 === 0).contarFrequencia(frase): Divide o texto recebido em palavras utilizando .split(' ') e percorre cada termo com a estrutura for...of, contabilizando a quantidade de repetições em um objeto chave-valor.
 
-**Objetivo:** Resolver problemas utilizando TypeScript, aproveitando recursos como tipagem estática e interfaces.
+Etapa 3: TypeScript (etapa3.ts)Usuario & filtrarMaioresDeIdade: Define um contrato de tipos através da interface Usuario (id, nome, idade) e implementa a filtragem de candidatos com idade igual ou superior a 18 anos.embaralharArray<T>: Função com tipagem genérica (<T>) que aceita coleções de qualquer tipo de dado (números, textos, objetos) e realiza a ordenação aleatória sem perder a integridade dos tipos.IProduto & GerenciadorProdutos: Modela um sistema de catálogo em memória com a interface IProduto. A classe GerenciadorProdutos encapsula a lista de itens com visibilidade private e disponibiliza métodos públicos para cadastro (adicionarProduto), listagem geral (listarProdutos) e consulta individual por ID (buscarPorId).
 
-**Desafios sugeridos:**
-- Implemente uma interface para representar um usuário e uma função que receba um array de usuários e retorne apenas os maiores de idade.
-- Implemente uma função genérica que embaralhe os elementos de um array de qualquer tipo.
-- Implemente um sistema simples de cadastro de produtos, utilizando classes e interfaces.
-
-**Entrega:** Crie um arquivo `etapa3.ts`, ou mais caso achar necessário, com o código e exemplos de uso.  É interessante que para cada função haja pelo menos três chamadas retornando os valores corretos. Documente as classes utilizadas e descreva exemplos de teste para o sistema.
-
----
-
-## Dicas
-
-- Escreva exemplos de uso para cada função.
-- Utilize boas práticas de programação.
-- Se desejar, utilize testes automatizados.
-
----
-
-## Como enviar
-
-1. Faça um fork deste repositório.
-2. Crie uma branch com seu nome.
-3. Suba seus arquivos de solução utilizando commits.
-4. Abra um Pull Request para revisão.
+🧪 Casos de TesteCada arquivo possui ao menos 3 cenários de execução com saídas impressas no console, cobrindo fluxos principais e tratamentos de casos de borda (como listas vazias ou buscas por identificadores inexistentes).
