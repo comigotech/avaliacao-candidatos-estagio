@@ -1,73 +1,31 @@
-# Avaliação para Candidatos a Estágio - Desenvolvedor TypeScript
+## Etapa 1: Java
+* **Arquivo:** Etapa1.java
+* **Descrição:** resolução dos problemas utilizando arrays primitivos e laços de repetição for. Foram implementadas funções para somar elementos, inverter arrays e deslocar itens para o final da fila.
+* **Compilador:** JDK (Java Development Kit) - javac
 
-<img width="2000" height="2000" alt="Image" src="https://github.com/user-attachments/assets/e645667c-a5a4-4045-9934-a8f02dc7a3f9" />
-
-Bem-vindo(a)! Que bom que você tem interesse em se juntar a equipe de desenvolvimento da Comigo!
-
-Este repositório contém o desafio para candidatos à vaga de estágio em desenvolvimento. O objetivo é avaliar seu raciocínio lógico, capacidade de resolução de problemas, conhecimento em programação e evolução no uso de tecnologias.
-
-## Como funciona
-
-O desafio é dividido em etapas de dificuldade crescente. Siga as instruções de cada etapa e envie suas soluções conforme orientado.
-
-Esse desafio deve ser realizado até onde você conseguir. É interessante que tente resolver com o mínimo auxílio de IA possível. Mas sinta-se à vontade para pesquisar na internet sobre conteúdos que o auxiliem, mas evite plágio!
-
-Ao final, a entrega deve conter os códigos produzidos e um README.md explicando os códigos produzidos em cada etapa de maneira sucinta.
-
----
-
-## Etapa 1: Resolução de Problemas (Lógica de Programação)
-
-**Objetivo:** Resolver problemas simples utilizando uma linguagem de programação de sua preferência.
-Note que se for uma linguagem que precise ser compilada, liste o compilador e coloque no README do projeto um passo a passo de como gerar o código.
-
-**Desafios etapa 1:**
-- Implemente uma função que receba um array de números e retorne a soma dos elementos.
-
-- Implemente uma função que receba como parametro um array de números e retorne um array com todos os elementos invertidos.
-
-- **Desafio** Dado um array de números, crie uma função que receba esse array e um número n qualquer como parametros. O código deve pegar os n primeiros números do array e remove-los do array e concatenar na cauda(parte de traz do array). Trate quaisquer casos que achar necessário.
-
-**Entrega:** Crie um arquivo `etapa1.<extensão>`, ou mais arquivos se desejar, com o código e as chamadas das funções passando os parametros. É interessante que para cada função haja pelo menos três chamadas retornando os valores corretos.
+**Como compilar e executar:**
+1. Abra o terminal na pasta do projeto.
+2. Compile o código com o comando: `javac Etapa1.java`
+3. Execute o programa com o comando: `java Etapa1`
 
 ---
 
 ## Etapa 2: JavaScript
+* **Arquivo:** etapa2.js
+* **Descrição:** o código usa o .filter() para encontrar números pares e métodos de manipulação de strings junto com objetos literais para contar a frequência de palavras em uma frase.
 
-**Objetivo:** Resolver problemas utilizando JavaScript.
-
-**Desafios sugeridos:**
-- Implemente uma função que filtre números pares de um array.
-- Implemente uma função que conte a frequência de cada palavra em uma frase.
-
-**Entrega:** Crie um arquivo `etapa2.js`, ou mais caso achar necessário, com o código e exemplos de uso. É interessante que para cada função haja pelo menos três chamadas retornando os valores corretos.
+**Como executar:**
+1. Ter o Node.js instalado.
+2. No terminal, rode o comando: `node etapa2.js`
 
 ---
 
 ## Etapa 3: TypeScript
+* **Arquivos:** etapa3.ts e etapa3_sistema.ts
+* **Descrição:** criação de uma interface Usuario para definir a estrutura de dados obrigatória (como nome e idade). A função principal foi tipada para receber e retornar estritamente um array de usuários (Usuario[]), utilizando o método funcional .filter() para garantir que apenas os usuários maiores de idade sejam retornados. Para demonstrar a flexibilidade da linguagem, foi implementada uma função utilizando Generics. Isso permite que a lógica de embaralhamento (baseada em .sort() e Math.random()) seja aplicada com segurança em arrays de qualquer tipo (sejam listas de números, strings ou objetos completos), mantendo a inferência de tipo intacta.
+* **Sistema da etapa 3:** o arquivo etapa3_sistema.ts contém um sistema simples de estoque. Ele utiliza a interface Produto (id, nome, preco) como contrato e a classe CadastroDeProdutos para encapsulamento.A classe possui um array privado e os métodos adicionarProduto() e listarProdutos(). Os testes simulam o cadastro de produtos e a leitura do estoque.
+* **Compilador:** TypeScript (tsc) via Node.js
 
-**Objetivo:** Resolver problemas utilizando TypeScript, aproveitando recursos como tipagem estática e interfaces.
-
-**Desafios sugeridos:**
-- Implemente uma interface para representar um usuário e uma função que receba um array de usuários e retorne apenas os maiores de idade.
-- Implemente uma função genérica que embaralhe os elementos de um array de qualquer tipo.
-- Implemente um sistema simples de cadastro de produtos, utilizando classes e interfaces.
-
-**Entrega:** Crie um arquivo `etapa3.ts`, ou mais caso achar necessário, com o código e exemplos de uso.  É interessante que para cada função haja pelo menos três chamadas retornando os valores corretos. Documente as classes utilizadas e descreva exemplos de teste para o sistema.
-
----
-
-## Dicas
-
-- Escreva exemplos de uso para cada função.
-- Utilize boas práticas de programação.
-- Se desejar, utilize testes automatizados.
-
----
-
-## Como enviar
-
-1. Faça um fork deste repositório.
-2. Crie uma branch com seu nome.
-3. Suba seus arquivos de solução utilizando commits.
-4. Abra um Pull Request para revisão.
+**Como compilar e executar:**
+1. Compile o arquivo TypeScript utilizando o npx: `npx tsc etapa3.ts` (repita para o arquivo do sistema).
+2. Isso gerará arquivos .js. Execute-os com o Node: `node etapa3.js` e `node etapa3_sistema.js`.
