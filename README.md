@@ -1,4 +1,4 @@
-Markdown# Avaliação para Candidatos a Estágio - Desenvolvedor TypeScript
+Avaliação para Candidatos a Estágio - Desenvolvedor TypeScript
 
 Este repositório contém a resolução dos desafios técnicos propostos para a vaga de estágio de desenvolvimento. O projeto aborda fundamentos de lógica de programação, manipulação de estruturas em JavaScript e aplicação de recursos do TypeScript (tipagem estática, generics, interfaces e classes).
 
